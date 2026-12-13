@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* @import url("https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;800&display=swap"); */
+
+@theme {
+  --font-kanit: "Kanit", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0f1116;
+  color: #ffffff;
+  font-family: "Kanit", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #b8ef72;
+  outline-offset: 4px;
+}
